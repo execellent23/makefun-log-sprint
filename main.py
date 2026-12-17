@@ -25,6 +25,7 @@ def _write(data, stem):
 
 def main():
     data, stem = _read()
+    # Per service: [request count, error count, latency sum].
     totals = {}
     get = totals.get
     lines = data.splitlines()
